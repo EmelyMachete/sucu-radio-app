@@ -2,13 +2,13 @@
   "name": "SUCU Radio SA",
   "short_name": "SUCU Radio",
   "description": "The Home of Dreamers. Where Your Voice Matters.",
-  "start_url": "/",
+  "start_url": "./",
   "display": "standalone",
   "background_color": "#080808",
   "theme_color": "#080808",
   "icons": [
     {
-      "src": "/icons/app-icon.png",
+      "src": "./icons/app-icon.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any maskable"

@@ -2,6 +2,14 @@
 
 This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
 
+## GitHub Pages deployment
+
+The GitHub Actions workflow at `../.github/workflows/deploy.yml` builds this app from the `sucu-app` directory and deploys it to:
+
+`https://emelymachete.github.io/sucu-radio-app/`
+
+In the repository settings, set **Pages → Build and deployment → Source** to **GitHub Actions**. The workflow deploys on pushes to `main` and can also be started manually from the Actions tab. It builds the SPA fallback page for direct route visits.
+
 Currently, two official plugins are available:
 
 - [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
